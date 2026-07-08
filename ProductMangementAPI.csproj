@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.17">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProductManagementCommon\ProductManagementCommon.csproj" />
+    <ProjectReference Include="..\ProductManagementData\ProductManagementData.csproj" />
+    <ProjectReference Include="..\ProductManagementModel\ProductManagementModel.csproj" />
+    <ProjectReference Include="..\ProductManagementService\ProductManagementService.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Uploads\Categories\" />
+    <Folder Include="Uploads\SubCategories\" />
+    <Folder Include="Uploads\Products\" />
+  </ItemGroup>
+
+</Project>
